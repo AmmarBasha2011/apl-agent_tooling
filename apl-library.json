@@ -3,7 +3,7 @@
  "package": "agent_tooling",
  "version": "1.0.0",
  "title": "مكتبة agent_tooling للغة APL",
- "description": "مكتبة agent_tooling للغة APL. كلمات عربية للغة APL تلف حزمة agent_tooling.",
+ "description": "سجل أدوات خفيف بأسماء عربية: اكتشاف الدوال، واستدعاء الأدوات عبر واجهة OpenAI.",
  "entry": "agent_tooling_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",

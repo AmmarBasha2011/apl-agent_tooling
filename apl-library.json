@@ -1,20 +1,23 @@
 {
- "name": "agent_tooling",
- "package": "agent_tooling",
- "version": "1.0.0",
- "title": "مكتبة agent_tooling للغة APL",
- "description": "سجل أدوات خفيف بأسماء عربية: اكتشاف الدوال، واستدعاء الأدوات عبر واجهة OpenAI.",
- "entry": "agent_tooling_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "agent_tooling"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "agent_tooling"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-agent_tooling"
+  "name": "agent_tooling",
+  "package": "agent_tooling",
+  "version": "1.0.0",
+  "title": "مكتبة agent_tooling للغة APL",
+  "description": "سجل أدوات خفيف بأسماء عربية: اكتشاف الدوال، واستدعاء الأدوات عبر واجهة OpenAI. pydantic (~483 KB), openai (~2 MB), httpx (~71 KB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
+  "entry": "agent_tooling_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "agent_tooling",
+    "pydantic",
+    "openai",
+    "httpx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "agent_tooling"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-agent_tooling"
 }
